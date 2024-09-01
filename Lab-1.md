@@ -17,7 +17,7 @@ Firewall GUI access - The GUI for the firewall can be accessed by using the LAN 
 ## Documentation
 
 |   IP Manager   |
-------------------
+|----------------|
 | LAN | 10.0.5.2 |
 | WAN | 10.0.17.2|
 

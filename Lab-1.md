@@ -16,10 +16,12 @@ Firewall GUI access - The GUI for the firewall can be accessed by using the LAN 
 
 ## Documentation
 
-|   IP Manager   |
-|----------------|
-| LAN | 10.0.5.2 |
-| WAN | 10.0.17.2|
+| Connection  | IP address  |
+|-------------|-------------| 
+| Host        | 10.0.5.100  |
+| LAN         | 10.0.5.2    |
+| WAN         | 10.0.17.105 |
+| Upstream GW | 10.0.17.2   |
 
 
 ## Useful commands:

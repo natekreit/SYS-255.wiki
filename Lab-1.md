@@ -14,6 +14,12 @@ Changing Default Settings - Changing the default settings on your machine can pr
 Firewall GUI access - The GUI for the firewall can be accessed by using the LAN IP address you assigned it on the workstation. This allows you to continue configuring and changing firewall settings easier by clicking around the website.
 
 
+## Documentation
+
+---
+|hi|
+---
+
 ## Useful commands:
 "ping" - used to test connectivity to a specific IP address or domain
          Modifiers - "-n" - allows you to pick the number of packets sent

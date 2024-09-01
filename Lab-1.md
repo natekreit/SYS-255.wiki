@@ -16,12 +16,12 @@ Firewall GUI access - The GUI for the firewall can be accessed by using the LAN 
 
 ## Documentation
 
-| Connection  | IP address  |
-|-------------|-------------| 
-| Host        | 10.0.5.100  |
-| LAN         | 10.0.5.2    |
-| WAN         | 10.0.17.105 |
-| Upstream GW | 10.0.17.2   |
+| Connection  | IP address  | Description                             |
+|-------------|-------------|-----------------------------------------|
+| Host        | 10.0.5.100  | IP address of the workstation VM        |
+| LAN         | 10.0.5.2    | IP address of the LAN gateway           |
+| WAN         | 10.0.17.105 | IP address of my workstation on the WAN |
+| Upstream GW | 10.0.17.2   | IP address of the WAN Gateway           |
 
 
 ## Useful commands:

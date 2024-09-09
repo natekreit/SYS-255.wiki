@@ -13,10 +13,10 @@ The member of tab lets you view and change what groups users are apart of. This 
 
 ## Computers
 ### General
-
+This section holds information about the computer name, DNS name, DC Type, and space to include a description.
 
 ### Operating System
-
+The OS section holds the type of OS and the version it is running.
 
 ### Member Of
 

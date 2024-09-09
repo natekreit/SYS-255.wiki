@@ -15,7 +15,18 @@ The DNS is the important piece of a domain that allows users to use nslookup com
 ## Records
 ### CNAME
 
+
 ### A
+The A stands for address. This is the most basic type of DNS record. It shows the IP address of a specific domain. These are used to match the IP address and a domain name.
 
 ### PTR
+The pointer record provides the domain name associated with an IP address. The PTR record is the opposite of the A record. They are used when attempting to reach a domain name in the browser, then the DNS lookup happens, then matching the domain name to the IP address.
 
+### MX
+This is a mail exchange record. The purpose of this is to forward email to the mail server. The MX record uses the SMTP which is the standard protocol for all mail.
+
+### NS
+This is the nameserver record, which indicates the DNS server that is authoritative for that domain. NS records will tell the internet where to go to find out a domain’s IP address. There are often more than one NS records which can indicate primary or secondary nameservers.
+
+### SRV
+This record specifies a host and port for specific services. These include voice over IP, instant messaging, and more. These will include an IP address and a port at the IP address. Some internet protocols require SRV to function.

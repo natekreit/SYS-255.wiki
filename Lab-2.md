@@ -14,7 +14,7 @@ The DNS is the important piece of a domain that allows users to use nslookup com
 
 ## Records
 ### CNAME
-
+This record is used to make allow domains to be searched by its alias if it has one. CNAME records always point at domain names and never at IP addresses.
 
 ### A
 The A stands for address. This is the most basic type of DNS record. It shows the IP address of a specific domain. These are used to match the IP address and a domain name.

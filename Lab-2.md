@@ -11,6 +11,15 @@ The account section lets you change the user logon name, unlock user accounts, a
 ### Member Of
 The member of tab lets you view and change what groups users are apart of. This is important to make sure the right people have the access they need and no more than what they need.
 
+## Computers
+### General
+
+
+### Operating System
+
+
+### Member Of
+
 
 # Domain Name Server (DNS)
 The DNS is the important piece of a domain that allows users to use nslookup commands for searches and troubleshooting server related problems. DNS has different records that are responsible for the searches and troubleshooting. Some of these include CNAME, A, PTR, and more.

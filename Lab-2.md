@@ -1,12 +1,15 @@
 # Active Directory (AD)
-Active Directory has the tools for a system administrator to add, remove, and change user information. This includes but is not limited to general information, account details, telephones, groups they are a part of, and many more.
+Active Directory has the tools for a system administrator to add, remove, and change user information. This includes but is not limited to general information, account details, telephones, member of groups, and many more.
 
 ## Users
 ### General Information
+The information in this area refers to the basics. As the admin I have access to change the users name, display name, description, office information if they worked in an office, a telephone number, email, and web page if they have one.
 
 ### Account Details
+The account section lets you change the user logon name, unlock user accounts, and multiple password settings that allow you to restrict someone from changing their password or forcing them to change it.
 
-### Groups
+### Member Of
+The member of tab lets you view and change what groups users are apart of. This is important to make sure the right people have the access they need and no more than what they need.
 
 
 # Domain Name Server (DNS)

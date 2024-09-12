@@ -24,3 +24,14 @@ wheel means administrator
 
 ### sudo -i
 Gives root privilege
+
+### pwd
+Print Working Directory will show you the directory you are in
+
+### cd
+'/home' takes you to the home directory
+'..' takes you to the parent directory
+
+### ls
+displays child directories in the current directory
+

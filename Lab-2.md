@@ -19,6 +19,15 @@ This section holds information about the computer name, DNS name, DC Type, and s
 The OS section holds the type of OS and the version it is running.
 
 ### Member Of
+This section covers what groups the machine is a part of.
+
+# Computer Management
+## DNS Manager
+### Forward lookup zones
+
+
+### Reverse lookup zones
+
 
 
 # Domain Name Server (DNS)

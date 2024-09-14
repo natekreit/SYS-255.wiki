@@ -1,6 +1,18 @@
 # Summary
 In this lab the DHCP host was configured. This includes connections to the firewall through the DNS server. DNS records were created to help support the transmissions.
 
+# Setting Static IP
+1. Open nmtui
+2. Edit a connection
+3. Enter your adapter
+*  Change IPv4 to manual
+*  Add your desired address and subnet
+*  Add your gateway IP
+*  Add your DNS server IP
+*  Add your name.local to search domains
+*  Ensure IPv6 automatically connects
+* Set system hostname to 'dhcp01-name'
+
 # Text Editors
 ## Nano
 open multiple files

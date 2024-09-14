@@ -47,5 +47,5 @@ Print Working Directory will show you the directory you are in
 ### ls
 displays child directories in the current directory
 
-## cat
+### cat
 used to read or write to files

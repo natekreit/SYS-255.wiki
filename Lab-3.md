@@ -22,6 +22,20 @@ undo redo
 command line editing
 multi-level undo
 
+# Man
+## Name
+Includes the name and basic summary of command
+
+## Synopsis
+Gives some examples of use-cases
+
+## Description
+In depth description of what the command is and does
+
+## Options
+Command line switches for the command
+
+
 # Useful Commands
 ### ifconfig
 Used to check IP address

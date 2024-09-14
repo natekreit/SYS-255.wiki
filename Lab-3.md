@@ -1,3 +1,15 @@
+# Summary
+In this lab the DHCP host was configured. This includes connections to the firewall through the DNS server. DNS records were created to help support the transmissions.
+
+# Text Editors
+## Nano
+open multiple files
+undo redo
+
+## Vi/Vim
+command line editing
+multi-level undo
+
 # Useful Commands
 ### ifconfig
 Used to check IP address
@@ -35,3 +47,5 @@ Print Working Directory will show you the directory you are in
 ### ls
 displays child directories in the current directory
 
+## cat
+used to read or write to files

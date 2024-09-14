@@ -75,3 +75,13 @@ displays child directories in the current directory
 
 ### cat
 used to read or write to files
+
+# 3 New Commands for Me
+### kill and killall
+Kills active process by process ID or name
+
+### service
+Used to start and stop services
+
+###whatis
+Used to find what a command is used for

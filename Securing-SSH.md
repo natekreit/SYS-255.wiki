@@ -1,3 +1,4 @@
-Vi /etc/ssh/sshd_config
-Change the root login availability to no
-Save and exit the file
+1. Vi /etc/ssh/sshd_config
+2. Change the root login availability to no
+3. Save and exit the file
+4. Sudo systemctl restart sshd

@@ -1,3 +1,7 @@
+# Summary
+Learned how to block root user logins remotely.
+
+# Commands
 1. Vi /etc/ssh/sshd_config
 2. Change the root login availability to no
 3. Save and exit the file

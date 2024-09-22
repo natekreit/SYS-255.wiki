@@ -5,10 +5,10 @@ In this lab I learned how to add the users I create to the groups I created and 
 ### chmod [group+-rwx] [destination]
 Changes file permissions
 
-### chown
+### chown [owner] [destination]
 Changes owner
 
-### chgrp
+### chgrp [group] [destination]
 Changes the group
 
 

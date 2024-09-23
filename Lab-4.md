@@ -3,8 +3,13 @@ In this lab I learned how to set up and configure a DHCP server by remoting into
 
 # Useful Commands
 ### sudo yum update
+updates machine
+
 ### sudo yum install dhcp-server
+installs dhcp packages
+
 ### sudo journalctl -u dhcpd | grep dhcp
+displays dhcp logs
 
 
 # Related protocols

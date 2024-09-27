@@ -1,6 +1,7 @@
 # Practice
-Nuke the VM's.
-Practice rebuilding the VM's.
+* Nuke the VM's
+* Practice rebuilding the VM's
+* Following these steps this can be done in under 3 hours
 
 # Path for assessment
 ## Part 1

@@ -8,6 +8,7 @@ Practice rebuilding the VM's.
 * Connect ad01-nathan to network
 * Connect wks01-nathan to network
 * Connect dhcp01-nathan to internet and create admin account
+* Test connectivity
 
 
 ## Part 2
@@ -18,3 +19,4 @@ Practice rebuilding the VM's.
 
 ## Part 3
 * Setup DHCP service
+* Configure DHCP on machines

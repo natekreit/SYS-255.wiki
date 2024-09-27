@@ -2,14 +2,19 @@
 Nuke the VM's.
 Practice rebuilding the VM's.
 
-# Path for assesment
+# Path for assessment
 ## Part 1
-* Setup fw01-nathan
-* Setup ad01-nathan
-* Setup wks01-nathan
-* Connect to dhcp01-nathan to internet
+* Configure fw01-nathan internet settings
+* Connect ad01-nathan to network
+* Connect wks01-nathan to network
+* Connect dhcp01-nathan to internet and create admin account
 
 
 ## Part 2
 * Configure ad01-nathan server
-* Create Records
+* Create DNS Records for all machines
+* Reconfigure all machines to use DNS
+* Test connectivity
+
+## Part 3
+* Setup DHCP service

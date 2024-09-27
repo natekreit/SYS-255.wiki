@@ -16,14 +16,14 @@ Firewall GUI access - The GUI for the firewall can be accessed by using the LAN 
 
 ## Documentation
 
-| Connection  | IP address  | Description                             |
-|-------------|-------------|-----------------------------------------|
-| Host        | 10.0.5.100  | IP address of the workstation VM        |
-| LAN         | 10.0.5.2    | IP address of the LAN gateway           |
-| DHCP        | 10.0.5.3    | IP address of dhcp01-nathan             |
-| DNS Server  | 10.0.5.5    | IP address of DNS server                |
-| WAN         | 10.0.17.105 | IP address of my workstation on the WAN |
-| Upstream GW | 10.0.17.2   | IP address of the WAN Gateway           |
+| Connection      | IP address  | Description                             |
+|-----------------|-------------|-----------------------------------------|
+| wks01-nathan    | 10.0.5.100  | IP address of the workstation VM        |
+| fw01-nathan LAN | 10.0.5.2    | IP address of the LAN gateway           |
+| dhcp01-nathan   | 10.0.5.3    | IP address of dhcp01-nathan             |
+| ad01-nathan     | 10.0.5.5    | IP address of DNS server                |
+| WAN             | 10.0.17.105 | IP address of my workstation on the WAN |
+| Upstream GW     | 10.0.17.2   | IP address of the WAN Gateway           |
 
 
 ## Useful commands:

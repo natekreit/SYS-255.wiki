@@ -15,8 +15,8 @@
 
 ## Change web server home page
 ### remove welcome.conf
-/etc/httpd/conf.d
-sudo rm -i welcome.conf
+### /etc/httpd/conf.d
+### sudo rm -i welcome.conf
 
 
 ## Create index.html

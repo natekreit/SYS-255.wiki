@@ -20,7 +20,7 @@
 
 
 ## Create index.html
-### /var/www/html
+### cd /var/www/html
 ### sudo echo "Welcome to my server!" > index.php
 
 ## Install PHP
